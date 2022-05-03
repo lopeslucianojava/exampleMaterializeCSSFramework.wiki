@@ -5,3 +5,8 @@ The purpose of the exampleMaterializeCSSFramework package is to share informatio
 **1. ExampleFormWithMaterializeCSSFramework**
 
 ![image](https://user-images.githubusercontent.com/101743897/166504001-df31da23-ca2c-42a6-80ac-69f222e03e46.png)
+
+
+**2. ExamplePreloaderWithMaterializeCSSFramework**
+
+![image](https://user-images.githubusercontent.com/101743897/166504415-537c600a-6878-4328-8514-7a28b6a0baf6.png)
